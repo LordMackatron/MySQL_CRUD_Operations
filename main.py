@@ -4,7 +4,7 @@ from mysql.connector import Error
 
 # importing of modules holding queries
 import create_database_query
-
+import queries_for_tables_creation
 
 
 
@@ -17,7 +17,7 @@ def create_server_connection(host_name, user_name, user_password, db_name):
             host = host_name,
             user = user_name,
             passwd = user_password,
-            database = db.name
+            database = db_name
         )
         print("MySQL Database connection successful!!")
     except Error as err:
@@ -36,7 +36,22 @@ def create_database(connection, query):
     # create a query to create database
 
 
+# create a function to run queries for database
+def execute_query(connection, query):
+    cursor = connection.cursor()
+    try:
+        cursor.execute(query)
+        connection.commit()
+        print("Query successful!")
+    except Error as err:
+        print(f"Error {err}")
+
 
 # Call function
 connection = create_server_connection("localhost", "root", "student", "school")
 
+# call function to execute queries to populate db with tables
+execute_query(connection, queries_for_tables_creation.create_participant_table)
+execute_query(connection, queries_for_tables_creation.create_course_table)
+execute_query(connection, queries_for_tables_creation.create_client_table)
+execute_query(connection, queries_for_tables_creation.create_teacher_table)
