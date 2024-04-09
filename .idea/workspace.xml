@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="286823eb-d4f5-4f2d-9174-5c76a1c3d613" name="Changes" comment="Created data tables for database">
-      <change afterPath="$PROJECT_DIR$/queries_for_populating_data_table.py" afterDir="false" />
+    <list default="true" id="286823eb-d4f5-4f2d-9174-5c76a1c3d613" name="Changes" comment="Created file to hold all queries to populate data tables in database">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/readMe.md" beforeDir="false" afterPath="$PROJECT_DIR$/readMe.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -155,7 +157,15 @@
       <option name="project" value="LOCAL" />
       <updated>1712680421775</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Created file to hold all queries to populate data tables in database">
+      <option name="closed" value="true" />
+      <created>1712680697590</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1712680697590</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -168,6 +178,7 @@
     <MESSAGE value="Specified database for main.py" />
     <MESSAGE value="Created files to hold queries to create tables for database." />
     <MESSAGE value="Created data tables for database" />
-    <option name="LAST_COMMIT_MESSAGE" value="Created data tables for database" />
+    <MESSAGE value="Created file to hold all queries to populate data tables in database" />
+    <option name="LAST_COMMIT_MESSAGE" value="Created file to hold all queries to populate data tables in database" />
   </component>
 </project>

@@ -25,3 +25,11 @@ Established connection from main.py to MySQL
 Created database from main.py
 # insert screenshot of db creation from output window from pycharm
 # insert screenshot from mysql showing db was created
+
+
+created data tables for database
+# insert screenshot of tables being created successfully in PyCharm
+# insert screenshot of sctual tables in MySQL
+
+Populated Data Tables with information
+# insert screenshot of each table being populated with data

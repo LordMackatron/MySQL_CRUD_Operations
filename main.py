@@ -5,6 +5,7 @@ from mysql.connector import Error
 # importing of modules holding queries
 import create_database_query
 import queries_for_tables_creation
+import queries_for_populating_data_table
 
 
 
@@ -51,7 +52,7 @@ def execute_query(connection, query):
 connection = create_server_connection("localhost", "root", "student", "school")
 
 # call function to execute queries to populate db with tables
-execute_query(connection, queries_for_tables_creation.create_participant_table)
-execute_query(connection, queries_for_tables_creation.create_course_table)
-execute_query(connection, queries_for_tables_creation.create_client_table)
-execute_query(connection, queries_for_tables_creation.create_teacher_table)
+execute_query(connection, queries_for_populating_data_table.populate_client_table)
+execute_query(connection, queries_for_populating_data_table.populate_teacher_table)
+execute_query(connection, queries_for_populating_data_table.populate_participant_table)
+execute_query(connection, queries_for_populating_data_table.populate_course_table)
