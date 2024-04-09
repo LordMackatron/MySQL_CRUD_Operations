@@ -15,3 +15,8 @@ Database Navigator
 MySql-connector 8.0 or ^
 MySQL-Connector-Python
 Pandas
+
+
+
+Established connection from main.py to MySQL
+# insert screenshot from output window showing db connection is successful

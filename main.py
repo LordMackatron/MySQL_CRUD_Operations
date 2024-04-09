@@ -17,4 +17,20 @@ def create_server_connection(host_name, user_name, user_password):
 
     return connection
 
+# create a function to create the database from main.py in MySQL
+def create_database(connection, query):
+    cursor = connection.cursor()
+    try:
+        cursor.execute(query)
+        print("Database Created Successfully!!")
+    except Error as err:
+        print(f"Error {err}")
+    # create a query to create database
+
+
+
+
+
+
+# Call function
 create_server_connection("localhost", "root", "student")

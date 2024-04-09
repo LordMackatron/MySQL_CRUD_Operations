@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="286823eb-d4f5-4f2d-9174-5c76a1c3d613" name="Changes" comment="Established connection to MySQL from PyCharm.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="286823eb-d4f5-4f2d-9174-5c76a1c3d613" name="Changes" comment="Established connection from main.py to MySQL.">
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/readMe.md" beforeDir="false" afterPath="$PROJECT_DIR$/readMe.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -101,13 +101,22 @@
       <option name="project" value="LOCAL" />
       <updated>1712674435964</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Established connection from main.py to MySQL.">
+      <option name="closed" value="true" />
+      <created>1712676373200</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1712676373200</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Created PyCharm environment." />
     <MESSAGE value="Created md file and stated purpose, Listed technologies needed as well as necessary dependencies." />
     <MESSAGE value="Established connection to MySQL from PyCharm." />
-    <option name="LAST_COMMIT_MESSAGE" value="Established connection to MySQL from PyCharm." />
+    <MESSAGE value="Established connection from main.py to MySQL." />
+    <option name="LAST_COMMIT_MESSAGE" value="Established connection from main.py to MySQL." />
   </component>
 </project>
