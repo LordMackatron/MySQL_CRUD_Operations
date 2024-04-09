@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="286823eb-d4f5-4f2d-9174-5c76a1c3d613" name="Changes" comment="Created File to Hold Database Creation Query">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/readMe.md" beforeDir="false" afterPath="$PROJECT_DIR$/readMe.md" afterDir="false" />
-    </list>
+    <list default="true" id="286823eb-d4f5-4f2d-9174-5c76a1c3d613" name="Changes" comment="Specified database for main.py" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -125,7 +121,23 @@
       <option name="project" value="LOCAL" />
       <updated>1712676981666</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Created Database from main.py">
+      <option name="closed" value="true" />
+      <created>1712678898068</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1712678898068</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Specified database for main.py">
+      <option name="closed" value="true" />
+      <created>1712679069605</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1712679069605</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -134,6 +146,8 @@
     <MESSAGE value="Established connection to MySQL from PyCharm." />
     <MESSAGE value="Established connection from main.py to MySQL." />
     <MESSAGE value="Created File to Hold Database Creation Query" />
-    <option name="LAST_COMMIT_MESSAGE" value="Created File to Hold Database Creation Query" />
+    <MESSAGE value="Created Database from main.py" />
+    <MESSAGE value="Specified database for main.py" />
+    <option name="LAST_COMMIT_MESSAGE" value="Specified database for main.py" />
   </component>
 </project>
