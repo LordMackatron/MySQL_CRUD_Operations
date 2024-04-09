@@ -1,0 +1,17 @@
+Purpose:
+The purpose of this application is to create a database for a school to
+process CRUD operations in regards the courses available, teachers for 
+each course,participants that will partake in the course and to showcase
+the clients available.
+
+
+Technologies Needed:
+PyCharm (Integrated Development Environment)
+MySQL 8.0 or ^
+
+
+Necessary Dependencies:
+Database Navigator
+MySql-connector 8.0 or ^
+MySQL-Connector-Python
+Pandas
