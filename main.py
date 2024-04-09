@@ -9,7 +9,7 @@ import create_database_query
 
 
 # create a function to establish/maintain connection from main.py to mysql
-def create_server_connection(host_name, user_name, user_password):
+def create_server_connection(host_name, user_name, user_password, db_name):
     # In the code above, "db_name" was added as the fourth argument
     connection = None
     try:
@@ -17,6 +17,7 @@ def create_server_connection(host_name, user_name, user_password):
             host = host_name,
             user = user_name,
             passwd = user_password,
+            database = db.name
         )
         print("MySQL Database connection successful!!")
     except Error as err:
@@ -37,7 +38,5 @@ def create_database(connection, query):
 
 
 # Call function
-connection = create_server_connection("localhost", "root", "student")
+connection = create_server_connection("localhost", "root", "student", "school")
 
-#call create database function
-create_database(connection, create_database_query.create_database_query)
