@@ -1,6 +1,13 @@
 import mysql.connector
 from mysql.connector import Error
 
+
+# importing of modules holding queries
+import create_database_query
+
+
+
+
 # create a function to establish/maintain connection from main.py to mysql
 def create_server_connection(host_name, user_name, user_password):
     # In the code above, "db_name" was added as the fourth argument
@@ -29,8 +36,8 @@ def create_database(connection, query):
 
 
 
-
-
-
 # Call function
-create_server_connection("localhost", "root", "student")
+connection = create_server_connection("localhost", "root", "student")
+
+#call create database function
+create_database(connection, create_database_query.create_database_query)

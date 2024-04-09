@@ -20,3 +20,8 @@ Pandas
 
 Established connection from main.py to MySQL
 # insert screenshot from output window showing db connection is successful
+
+
+Created database from main.py
+# insert screenshot of db creation from output window from pycharm
+# insert screenshot from mysql showing db was created
