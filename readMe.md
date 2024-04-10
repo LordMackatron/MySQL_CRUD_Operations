@@ -40,6 +40,7 @@ Reading information from data tables in main.py
 
 Update Isobel Ivanova's last name to Greene (teacher table) and update Marina
 Berg Phone number to be 573-555-8888 (participant table)
-# insert these screenshots
+#  insert these screenshots
+
 
 Deleted course 20 from course table
