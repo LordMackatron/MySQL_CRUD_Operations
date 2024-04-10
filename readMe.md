@@ -33,3 +33,7 @@ created data tables for database
 
 Populated Data Tables with information
 # insert screenshot of each table being populated with data
+
+
+Reading information from data tables in main.py
+# insert screenshot of data tavles being read in main.py(all 4)

@@ -6,6 +6,7 @@ from mysql.connector import Error
 import create_database_query
 import queries_for_tables_creation
 import queries_for_populating_data_table
+import queries_for_reading_data_tables
 
 
 
@@ -48,11 +49,38 @@ def execute_query(connection, query):
         print(f"Error {err}")
 
 
+# create a function to read the information from your data table
+def read_query(connection, query):
+    cursor = connection.cursor()
+    result = None
+    try:
+        cursor.execute(query)
+        result = cursor.fetchall()
+        return result
+    except Error as err:
+        print(f"Error {err}")
+
+
 # Call function
 connection = create_server_connection("localhost", "root", "student", "school")
 
 # call function to execute queries to populate db with tables
-execute_query(connection, queries_for_populating_data_table.populate_client_table)
-execute_query(connection, queries_for_populating_data_table.populate_teacher_table)
-execute_query(connection, queries_for_populating_data_table.populate_participant_table)
-execute_query(connection, queries_for_populating_data_table.populate_course_table)
+clients = read_query(connection, queries_for_reading_data_tables.display_client_table)
+for client_data in clients:
+    print(client_data)
+print()
+
+courses = read_query(connection, queries_for_reading_data_tables.display_course_table)
+for course_data in courses:
+    print(course_data)
+print()
+
+participants = read_query(connection, queries_for_reading_data_tables.display_participant_table)
+for participant_data in participants:
+    print(participant_data)
+print()
+
+teachers = read_query(connection, queries_for_reading_data_tables.display_teacher_table)
+for teacher_data in teachers:
+    print(teacher_data)
+print()
