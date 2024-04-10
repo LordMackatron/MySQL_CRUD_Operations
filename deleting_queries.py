@@ -1,0 +1,1 @@
+delete_query = "delete from course where course_id = 20"

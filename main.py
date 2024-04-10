@@ -1,13 +1,13 @@
 import mysql.connector
 from mysql.connector import Error
 
-
 # importing of modules holding queries
 import create_database_query
 import queries_for_tables_creation
 import queries_for_populating_data_table
 import queries_for_reading_data_tables
 import queries_for_updating
+import deleting_queries
 
 # create a function to establish/maintain connection from main.py to mysql
 def create_server_connection(host_name, user_name, user_password, db_name):
@@ -61,16 +61,10 @@ def read_query(connection, query):
 connection = create_server_connection("localhost", "root", "student", "school")
 
 # Utilize work horse function to run updating queries
-execute_query(connection, queries_for_updating.teacher_table_update)
-execute_query(connection, queries_for_updating.participant_table_update)
+execute_query(connection, deleting_queries.delete_query)
 
 # read the data tables
-participants = read_query(connection, queries_for_reading_data_tables.display_participant_table)
-for participant_data in participants:
-    print(participant_data)
-print()
-
-teachers = read_query(connection, queries_for_reading_data_tables.display_teacher_table)
-for teacher_data in teachers:
-    print(teacher_data)
+courses = read_query(connection, queries_for_reading_data_tables.display_course_table)
+for course_data in courses:
+    print(course_data)
 print()
