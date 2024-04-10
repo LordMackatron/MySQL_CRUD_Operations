@@ -37,3 +37,7 @@ Populated Data Tables with information
 
 Reading information from data tables in main.py
 # insert screenshot of data tavles being read in main.py(all 4)
+
+Update Isobel Ivanova's last name to Greene (teacher table) and update Marina
+Berg Phone number to be 573-555-8888 (participant table)
+# insert these screenshots

@@ -7,8 +7,7 @@ import create_database_query
 import queries_for_tables_creation
 import queries_for_populating_data_table
 import queries_for_reading_data_tables
-
-
+import queries_for_updating
 
 # create a function to establish/maintain connection from main.py to mysql
 def create_server_connection(host_name, user_name, user_password, db_name):
@@ -37,7 +36,6 @@ def create_database(connection, query):
         print(f"Error {err}")
     # create a query to create database
 
-
 # create a function to run queries for database
 def execute_query(connection, query):
     cursor = connection.cursor()
@@ -47,7 +45,6 @@ def execute_query(connection, query):
         print("Query successful!")
     except Error as err:
         print(f"Error {err}")
-
 
 # create a function to read the information from your data table
 def read_query(connection, query):
@@ -60,21 +57,14 @@ def read_query(connection, query):
     except Error as err:
         print(f"Error {err}")
 
-
 # Call function
 connection = create_server_connection("localhost", "root", "student", "school")
 
-# call function to execute queries to populate db with tables
-clients = read_query(connection, queries_for_reading_data_tables.display_client_table)
-for client_data in clients:
-    print(client_data)
-print()
+# Utilize work horse function to run updating queries
+execute_query(connection, queries_for_updating.teacher_table_update)
+execute_query(connection, queries_for_updating.participant_table_update)
 
-courses = read_query(connection, queries_for_reading_data_tables.display_course_table)
-for course_data in courses:
-    print(course_data)
-print()
-
+# read the data tables
 participants = read_query(connection, queries_for_reading_data_tables.display_participant_table)
 for participant_data in participants:
     print(participant_data)
