@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="286823eb-d4f5-4f2d-9174-5c76a1c3d613" name="Changes" comment="Created file to hold all queries to populate data tables in database">
+    <list default="true" id="286823eb-d4f5-4f2d-9174-5c76a1c3d613" name="Changes" comment="Populated all data tables.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/readMe.md" beforeDir="false" afterPath="$PROJECT_DIR$/readMe.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,9 +25,9 @@
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 5
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
   <component name="ProjectId" id="2erpmQpMLoTEbks6qXj2jd58Ahd" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
@@ -42,6 +40,7 @@
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/Student/PycharmProjects/MySQL_School_Demo_Lab/pythonProject1",
     "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
 }]]></component>
@@ -165,7 +164,15 @@
       <option name="project" value="LOCAL" />
       <updated>1712680697590</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="Populated all data tables.">
+      <option name="closed" value="true" />
+      <created>1712681826550</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1712681826550</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -179,6 +186,7 @@
     <MESSAGE value="Created files to hold queries to create tables for database." />
     <MESSAGE value="Created data tables for database" />
     <MESSAGE value="Created file to hold all queries to populate data tables in database" />
-    <option name="LAST_COMMIT_MESSAGE" value="Created file to hold all queries to populate data tables in database" />
+    <MESSAGE value="Populated all data tables." />
+    <option name="LAST_COMMIT_MESSAGE" value="Populated all data tables." />
   </component>
 </project>
